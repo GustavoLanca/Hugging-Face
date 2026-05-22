@@ -1,0 +1,5 @@
+# Lista de bibliotecas necessárias para o projeto
+# Para instalar: pip install -r requirements.txt
+transformers
+torch
+datasets
